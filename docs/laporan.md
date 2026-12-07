@@ -48,7 +48,7 @@ Program ini memiliki beberapa batasan:
 
 ## 2.1 Gambaran Umum Sistem
 
-SIMIK dirancang sebagai program pendataan inventaris yang memungkinkan pengguna memasukkan informasi barang berdasarkan ruangan tertentu.
+Sistem ini dirancang sebagai program pendataan inventaris yang memungkinkan pengguna memasukkan informasi barang berdasarkan ruangan tertentu.
 
 Data yang dimasukkan kemudian diproses untuk mengetahui kondisi inventaris. Program membedakan jumlah barang yang masih layak digunakan dan jumlah barang yang rusak.
 
@@ -190,7 +190,7 @@ Untuk mengatasi kendala tersebut, dilakukan beberapa upaya:
 
 ## 5.1 Kesimpulan
 
-Proyek SIMIK merupakan program berbasis bahasa C yang dirancang untuk membantu pendataan dan pemantauan inventaris ruang kelas.
+Proyek ini merupakan program berbasis bahasa C yang dirancang untuk membantu pendataan dan pemantauan inventaris ruang kelas.
 
 Program dikembangkan dengan beberapa fitur utama, yaitu penambahan data barang, penampilan data inventaris, pencarian barang, serta penyortiran berdasarkan jumlah kekurangan.
 
