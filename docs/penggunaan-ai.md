@@ -54,6 +54,10 @@ Berikut merupakan sumber yang digunakan sebagai bahan pembelajaran dan pendukung
 
 2. **Materi Perkuliahan.** Modul dan materi pembelajaran pemrograman bahasa C yang diberikan selama perkuliahan. Digunakan sebagai acuan dalam memahami konsep dasar pemrograman dan penerapannya.
 
+3. **Google.** Gemini. Digunakan sebagai alat bantu memahami konsep pemrograman C, menganalisis pesan kesalahan pada saat mengcompile, serta memperoleh masukan dalam pengembangan program.
+   https://gemini.google.com/
+
+
 ### Sumber Kode dan Pustaka
 
 Program dikembangkan secara bertahap berdasarkan pemahaman dan implementasi pribadi. Tidak mengambil program utuh dari mahasiswa lain maupun sumber kode pihak lain.
