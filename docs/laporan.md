@@ -150,7 +150,7 @@ Mempelajari proses penyortiran dengan menggunakan contoh angka.
 Menguji setiap fitur secara bertahap sebelum menggabungkannya.
 Memperbaiki kesalahan kode berdasarkan pesan error yang muncul.
 
-BAB V. KESIMPULAN DAN RENCANA PENGEMBANGAN
+BAB VI. KESIMPULAN DAN RENCANA PENGEMBANGAN
 5.1 Kesimpulan
 Proyek ini merupakan program berbasis bahasa C yang dirancang untuk membantu pendataan dan pemantauan inventaris ruang kelas.
 
