@@ -1,172 +1,157 @@
-//LAPORAN PERKEMBANGAN
-Disusun untuk memenuhi penugasan proyek akhir individu
+# LAPORAN PERKEMBANGAN
 
-Disusun oleh:
+*Disusun untuk memenuhi penugasan proyek akhir individu*
 
-Nama: Muhammad Alief Dhiaulhaq
-NIM: 2601339
-Kelas: 1B
-Program Studi: Mekatronika dan Kecerdasan Buatan (MKB)
-Kampus: UPI Purwakarta
-Tahun: 2026
+**Disusun oleh:**
+* **Nama:** Muhammad Alief Dhiaulhaq
+* **NIM:** 2601339
+* **Kelas:** 1B
+* **Program Studi:** Mekatronika dan Kecerdasan Buatan (MKB)
+* **Kampus:** UPI Purwakarta
+* **Tahun:** 2026
 
-BAB I. PENDAHULUAN
-1.1 Latar Belakang
-Ketersediaan fasilitas ruang kelas merupakan salah satu faktor penting dalam menunjang kenyamanan dan kelancaran proses perkuliahan. Berdasarkan pengamatan langsung selama mengikuti kegiatan perkuliahan, masih ditemukan permasalahan berupa kurangnya jumlah kursi dan meja serta adanya barang yang mengalami kerusakan.
+---
 
-Permasalahan tersebut dapat mengganggu aktivitas mahasiswa dan menyulitkan pengelola sarana dan prasarana dalam menentukan prioritas perbaikan maupun pemenuhan kebutuhan inventaris.
+## BAB I. PENDAHULUAN
 
-Berdasarkan permasalahan tersebut, dikembangkan sebuah program bernama sistem pengelolaan dan manajemen barang di dalam kelas menggunakan bahasa pemrograman C.
+### 1.1 Latar Belakang
+Ketersediaan fasilitas ruang kelas merupakan salah satu faktor penting dalam menunjang kenyamanan dan kelancaran proses perkuliahan. Berdasarkan pengamatan langsung selama mengikuti kegiatan perkuliahan, masih ditemukan permasalahan berupa kurangnya jumlah kursi dan meja serta adanya barang yang mengalami kerusakan. 
 
-1.2 Tujuan Proyek
-Membantu pendataan inventaris barang di ruang kelas.
-Mengetahui jumlah barang yang layak dan rusak.
-Menghitung jumlah kekurangan barang berdasarkan kebutuhan ideal.
-Menampilkan urutan prioritas barang yang mengalami kekurangan.
-Mempermudah pencarian data inventaris.
-1.3 Batasan Sistem
-> Program ini memiliki beberapa batasan:
-ketika pengguna memasukan data harus sesuai aturan, contoh ketika memasukan angka harus angka dst..
-Program dijalankan melalui terminal menggunakan bahasa C.
-Pendataan difokuskan pada inventaris ruang kelas.
-Pengguna memasukkan nama barang dan nama ruangan secara mandiri.
-Kapasitas maksimal pendataan adalah 25 jenis barang.
-Program tidak menggunakan kode barang.
-Program tidak menangani pengadaan barang secara otomatis maupun pengelolaan anggaran.
+Permasalahan tersebut dapat mengganggu aktivitas mahasiswa dan menyulitkan pengelola sarana dan prasarana dalam menentukan prioritas perbaikan maupun pemenuhan kebutuhan inventaris. Berdasarkan permasalahan tersebut, dikembangkan sebuah program bernama sistem pengelolaan dan manajemen barang di dalam kelas menggunakan bahasa pemrograman C.
 
-BAB II. PERANCANGAN SISTEM
-2.1 Gambaran Umum Sistem
-Sistem ini dirancang sebagai program pendataan inventaris yang memungkinkan pengguna memasukkan informasi barang berdasarkan ruangan tertentu.
+### 1.2 Tujuan Proyek
+* Membantu pendataan inventaris barang di ruang kelas.
+* Mengetahui jumlah barang yang layak dan rusak.
+* Menghitung jumlah kekurangan barang berdasarkan kebutuhan ideal.
+* Menampilkan urutan prioritas barang yang mengalami kekurangan.
+* Mempermudah pencarian data inventaris.
 
-Data yang dimasukkan kemudian diproses untuk mengetahui kondisi inventaris. Program membedakan jumlah barang yang masih layak digunakan dan jumlah barang yang rusak.
+### 1.3 Batasan Sistem
+Program ini memiliki beberapa batasan sebagai berikut:
+* Pengguna harus memasukkan data sesuai aturan yang ditetapkan (contoh: ketika diminta memasukkan angka, input harus berupa angka, dst.).
+* Program dijalankan melalui terminal menggunakan bahasa C.
+* Pendataan difokuskan pada inventaris ruang kelas.
+* Pengguna memasukkan nama barang dan nama ruangan secara mandiri.
+* Kapasitas maksimal pendataan adalah 25 jenis barang.
+* Program tidak menggunakan kode barang.
+* Program tidak menangani pengadaan barang secara otomatis maupun pengelolaan anggaran.
 
-Hasil pengolahan tersebut digunakan untuk mengetahui jumlah kekurangan dan menentukan prioritas barang yang perlu diperhatikan.
+---
 
-2.2 Data yang Digunakan
+## BAB II. PERANCANGAN SISTEM
+
+### 2.1 Gambaran Umum Sistem
+Sistem ini dirancang sebagai program pendataan inventaris yang memungkinkan pengguna memasukkan informasi barang berdasarkan ruangan tertentu. Data yang dimasukkan kemudian diproses untuk mengetahui kondisi inventaris. Program membedakan jumlah barang yang masih layak digunakan dan jumlah barang yang rusak. Hasil pengolahan tersebut digunakan untuk mengetahui jumlah kekurangan dan menentukan prioritas barang yang perlu diperhatikan.
+
+### 2.2 Data yang Digunakan
 Data yang direncanakan untuk setiap inventaris meliputi:
 
-No.	Data	Jenis
-1	Nama barang	Teks
-2	Nama ruangan	Teks
-3	Kebutuhan ideal	Bilangan bulat
-4	Jumlah barang layak	Bilangan bulat
-5	Jumlah barang rusak	Bilangan bulat
-6	Jumlah keseluruhan	Bilangan bulat
-7	Jumlah kekurangan	Bilangan bulat
-Data tersebut direncanakan untuk dikelola menggunakan Array of Struct.
+| No. | Data | Jenis |
+| :---: | :--- | :--- |
+| 1 | Nama barang | Teks |
+| 2 | Nama ruangan | Teks |
+| 3 | Kebutuhan ideal | Bilangan bulat |
+| 4 | Jumlah barang layak | Bilangan bulat |
+| 5 | Jumlah barang rusak | Bilangan bulat |
+| 6 | Jumlah keseluruhan | Bilangan bulat |
+| 7 | Jumlah kekurangan | Bilangan bulat |
 
-2.3 Perhitungan Inventaris
-Program menggunakan dua perhitungan utama.
+*Catatan: Data tersebut direncanakan untuk dikelola menggunakan **Array of Struct**.*
 
-A. Jumlah keseluruhan barang
+### 2.3 Perhitungan Inventaris
+Program menggunakan dua perhitungan utama:
 
-Jumlah keseluruhan = Jumlah barang layak + Jumlah barang rusak.
+1. **Jumlah keseluruhan barang**
+   $$\text{Jumlah keseluruhan} = \text{Jumlah barang layak} + \text{Jumlah barang rusak}$$
 
-B. Jumlah kekurangan barang
+2. **Jumlah kekurangan barang**
+   $$\text{Jumlah kekurangan} = \text{Kebutuhan ideal} - \text{Jumlah barang layak}$$
+   * Barang yang rusak tidak dihitung sebagai pemenuh kebutuhan karena tidak dapat digunakan sebagaimana mestinya.
+   * Apabila jumlah barang layak sudah memenuhi kebutuhan ideal, jumlah kekurangan ditampilkan sebagai nol (`0`).
 
-Jumlah kekurangan = Kebutuhan ideal - Jumlah barang layak.
+### 2.4 Algoritma yang Digunakan
+* **Linear Search:** Digunakan untuk mencari data barang berdasarkan nama barang yang dimasukkan oleh pengguna.
+* **Bubble Sort:** Digunakan untuk mengurutkan data barang berdasarkan jumlah kekurangan, mulai dari jumlah kekurangan terbesar hingga terkecil. Dengan demikian, barang yang memiliki tingkat kekurangan paling besar dapat ditampilkan sebagai prioritas utama.
 
-Barang yang rusak tidak dihitung sebagai pemenuh kebutuhan karena tidak dapat digunakan sebagaimana mestinya.
-
-Apabila jumlah barang layak sudah memenuhi kebutuhan ideal, jumlah kekurangan ditampilkan sebagai nol.
-
-2.4 Algoritma yang Digunakan
-A. Linear Search
-
-Digunakan untuk mencari data barang berdasarkan nama barang yang dimasukkan oleh pengguna.
-
-B. Bubble Sort
-
-Digunakan untuk mengurutkan data barang berdasarkan jumlah kekurangan, mulai dari jumlah kekurangan terbesar hingga terkecil.
-
-Dengan demikian, barang yang memiliki tingkat kekurangan paling besar dapat ditampilkan sebagai prioritas utama.
-
-2.5 Rancangan Alur Program
+### 2.5 Rancangan Alur Program
 Secara umum, program memiliki alur sebagai berikut:
+1. Program dimulai.
+2. Menampilkan menu utama.
+3. Pengguna memilih fitur yang tersedia.
+4. Program menjalankan fungsi sesuai pilihan.
+5. Program menampilkan hasil pengolahan data.
+6. Pengguna dapat kembali ke menu utama.
+7. Program berakhir ketika pengguna memilih menu keluar.
 
-Program dimulai.
-Menampilkan menu utama.
-Pengguna memilih fitur yang tersedia.
-Program menjalankan fungsi sesuai pilihan.
-Program menampilkan hasil pengolahan data.
-Pengguna dapat kembali ke menu utama.
-Program berakhir ketika pengguna memilih menu keluar.
+---
 
-BAB III. PERKEMBANGAN IMPLEMENTASI PROGRAM
-3.1 Lingkungan Pengembangan
+## BAB III. PERKEMBANGAN IMPLEMENTASI PROGRAM
+
+### 3.1 Lingkungan Pengembangan
 Program dikembangkan menggunakan:
+* **Bahasa pemrograman:** C
+* **Media pengembangan:** Code editor dan terminal
+* **Sistem pengoperasian:** Program berbasis terminal
+* **Pengelolaan kode:** GitHub
 
-Bahasa pemrograman: C.
-Media pengembangan: Code editor dan terminal.
-Sistem pengoperasian: Program berbasis terminal.
-Pengelolaan kode: GitHub.
-
-3.2 Fitur yang Dikembangkan
+### 3.2 Fitur yang Dikembangkan
 Pengembangan program dilakukan secara bertahap agar setiap fungsi dapat dipahami dan diuji sebelum digabungkan menjadi satu sistem.
 
-1. Fitur Tambah Barang
+1. **Fitur Tambah Barang**
+   Fitur ini digunakan untuk memasukkan data inventaris baru. Pengguna dapat mengisi nama barang, nama ruangan, kebutuhan ideal, jumlah barang layak, dan jumlah barang rusak.
+2. **Fitur Rekapitulasi dan Prioritas Barang**
+   Fitur ini digunakan untuk menampilkan data inventaris yang telah dimasukkan serta melihat jumlah kekurangan barang. Data kemudian diproses untuk mengetahui barang yang memiliki tingkat kekurangan lebih tinggi.
+3. **Fitur Pencarian Barang**
+   Fitur ini dirancang untuk membantu pengguna menemukan data inventaris berdasarkan nama barang menggunakan algoritma *Linear Search*.
+4. **Fitur Penyortiran**
+   Fitur ini dikembangkan menggunakan algoritma *Bubble Sort* untuk mengurutkan data berdasarkan jumlah kekurangan barang dari yang terbesar hingga terkecil.
 
-Fitur ini digunakan untuk memasukkan data inventaris baru. Pengguna dapat mengisi nama barang, nama ruangan, kebutuhan ideal, jumlah barang layak, dan jumlah barang rusak.
+### 3.3 Perkembangan Pengerjaan
+* **2 Desember 2026:** Awal perancangan program seperti alur, proses, dan output yang dikeluarkan.
+* **3 Desember 2026:** Pembuatan algoritma menggunakan *flowchart* dan menyusun usulan masalah.
+* **4 Desember 2026:** Pembuatan algoritma dan program kotor (*draft* kode).
+* **5 – 6 Desember 2026:** Pembuatan program sampai tuntas.
+* **7 Desember 2026:** Menyusun repositori, pembuatan `README`, dan pengambilan video (*take video*).
+* **8 Desember 2026:** Finalisasi.
 
-2. Fitur Rekapitulasi dan Prioritas Barang
+---
 
-Fitur ini digunakan untuk menampilkan data inventaris yang telah dimasukkan serta melihat jumlah kekurangan barang.
+## BAB IV. KENDALA DAN PENYELESAIAN
 
-Data kemudian diproses untuk mengetahui barang yang memiliki tingkat kekurangan lebih tinggi.
-
-3. Fitur Pencarian Barang
-
-Fitur ini dirancang untuk membantu pengguna menemukan data inventaris berdasarkan nama barang menggunakan algoritma Linear Search.
-
-4. Fitur Penyortiran
-
-Fitur ini dikembangkan menggunakan algoritma Bubble Sort untuk mengurutkan data berdasarkan jumlah kekurangan barang dari yang terbesar hingga terkecil.
-
-3.3 Perkembangan Pengerjaan:
-> 2 Desember 2026, awal perancangan program seperti alur, proses dan ouput yang di keluarkann
-> 3 Desember 2026, pembuatan algoritma menggunakan flow chart dan menyusun usulan masalah
-> 4 Desember 2026, pembuatan algoritma dan program kotor 
-> 5 - 6 Desember 2026, pembuatan program sampai tuntas
-> 7 Desember 2026, menyusun repositori dan pembuatan README dan take video
-> 8 Desember 2026, finalis
-
-
-BAB IV. KENDALA DAN PENYELESAIAN
-4.1 Kendala yang Dihadapi
+### 4.1 Kendala yang Dihadapi
 Selama proses pengembangan program, terdapat beberapa kendala yang ditemukan, antara lain:
+* Masih mengalami kesulitan dalam memahami penggunaan *array* dan pengelolaan indeks data.
+* Mengalami kesulitan dalam memahami proses penyortiran data menggunakan *Bubble Sort*.
+* Masih mempelajari proses pencarian data menggunakan *Linear Search*.
+* Mengalami beberapa kesalahan penulisan kode (*syntax error*) dan kesalahan ketika menjalankan program melalui terminal.
+* Mencari solusi penanganan (*error handling*) ketika pengguna memasukkan input yang tidak sesuai perintah.
 
-Masih mengalami kesulitan dalam memahami penggunaan array dan pengelolaan indeks data.
-Mengalami kesulitan dalam memahami proses penyortiran data menggunakan Bubble Sort.
-Masih mempelajari proses pencarian data menggunakan Linear Search.
-Mengalami beberapa kesalahan penulisan kode dan kesalahan ketika menjalankan program melalui terminal.
-mencari solusi ketika pengguna memasukan yang tidak sesuai perintah
-
-4.2 Upaya Penyelesaian
+### 4.2 Upaya Penyelesaian
 Untuk mengatasi kendala tersebut, dilakukan beberapa upaya:
+* Mempelajari kembali konsep dasar bahasa C secara bertahap.
+* Memahami fungsi dan parameter melalui contoh program sederhana.
+* Mempelajari proses penyortiran dengan menggunakan simulasi contoh angka.
+* Menguji setiap fitur secara bertahap sebelum menggabungkannya.
+* Memperbaiki kesalahan kode berdasarkan pesan *error* yang muncul.
 
-Mempelajari kembali konsep dasar bahasa C secara bertahap.
-Memahami fungsi dan parameter melalui contoh program sederhana.
-Mempelajari proses penyortiran dengan menggunakan contoh angka.
-Menguji setiap fitur secara bertahap sebelum menggabungkannya.
-Memperbaiki kesalahan kode berdasarkan pesan error yang muncul.
+---
 
-BAB VI. KESIMPULAN DAN RENCANA PENGEMBANGAN
-5.1 Kesimpulan
-Proyek ini merupakan program berbasis bahasa C yang dirancang untuk membantu pendataan dan pemantauan inventaris ruang kelas.
+## BAB V. KESIMPULAN DAN RENCANA PENGEMBANGAN
 
-Program dikembangkan dengan beberapa fitur utama, yaitu penambahan data barang, penampilan data inventaris, pencarian barang, serta penyortiran berdasarkan jumlah kekurangan.
+### 5.1 Kesimpulan
+Proyek ini merupakan program berbasis bahasa C yang dirancang untuk membantu pendataan dan pemantauan inventaris ruang kelas. Program dikembangkan dengan beberapa fitur utama, yaitu penambahan data barang, penampilan data inventaris, pencarian barang, serta penyortiran berdasarkan jumlah kekurangan. Dalam proses pengembangannya, beberapa fitur telah mulai berhasil dibuat dan diuji secara bertahap. Namun, program masih memerlukan penyempurnaan dan pengujian menyeluruh agar seluruh fungsi dapat berjalan dengan baik.
 
-Dalam proses pengembangannya, beberapa fitur telah mulai berhasil dibuat dan diuji secara bertahap. Namun, program masih memerlukan penyempurnaan dan pengujian menyeluruh agar seluruh fungsi dapat berjalan dengan baik.
-
-5.2 Rencana Pengembangan Selanjutnya
+### 5.2 Rencana Pengembangan Selanjutnya
 Beberapa hal yang akan dilakukan pada tahap berikutnya adalah:
+* Menyelesaikan seluruh fungsi yang masih dalam proses pengembangan.
+* Mengintegrasikan seluruh fitur ke dalam menu utama.
+* Memastikan perhitungan jumlah kekurangan berjalan dengan benar.
+* Melakukan pengujian menggunakan beberapa data inventaris.
+* Memperbaiki kesalahan yang ditemukan selama pengujian.
+* Menyiapkan dokumentasi dan hasil akhir program.
 
-Menyelesaikan seluruh fungsi yang masih dalam proses pengembangan.
-Mengintegrasikan seluruh fitur ke dalam menu utama.
-Memastikan perhitungan jumlah kekurangan berjalan dengan benar.
-Melakukan pengujian menggunakan beberapa data inventaris.
-Memperbaiki kesalahan yang ditemukan selama pengujian.
-Menyiapkan dokumentasi dan hasil akhir program.
-PENUTUP
+---
+
+## PENUTUP
 
 Demikian laporan perkembangan proyek SIMIK tahap 2 ini dibuat sebagai dokumentasi proses perancangan dan implementasi program. Diharapkan program ini dapat dikembangkan lebih lanjut sehingga mampu membantu pengelolaan inventaris ruang kelas secara lebih terstruktur dan efektif.
