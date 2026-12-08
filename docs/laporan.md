@@ -1,4 +1,4 @@
-//LAPORAN PERKEMBANGAN
+LAPORAN PERKEMBANGAN
 Disusun untuk memenuhi penugasan proyek akhir individu
 
 Disusun oleh:
