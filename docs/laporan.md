@@ -154,4 +154,4 @@ Beberapa hal yang akan dilakukan pada tahap berikutnya adalah:
 
 ## PENUTUP
 
-Demikian laporan perkembangan proyek tahap 2 ini dibuat sebagai dokumentasi proses perancangan dan implementasi program. Diharapkan program ini dapat dikembangkan lebih lanjut sehingga mampu membantu pengelolaan inventaris ruang kelas secara lebih terstruktur dan efektif.
+Demikian laporan perkembangan proyek akhir ini dibuat sebagai dokumentasi proses perancangan dan implementasi program. Diharapkan program ini dapat dikembangkan lebih lanjut sehingga mampu membantu pengelolaan inventaris ruang kelas secara lebih terstruktur dan efektif.
