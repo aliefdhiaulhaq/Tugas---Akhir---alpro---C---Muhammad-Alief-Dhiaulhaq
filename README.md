@@ -140,7 +140,7 @@ Data yang digunakan meliputi nama barang, nama ruangan, jumlah keseluruhan baran
 * **Repo** : https://github.com/aliefdhiaulhaq/Tugas---Akhir---alpro---C---Muhammad-Alief-Dhiaulhaq.git
 * **Link YouTube** : https://youtu.be/qXFMMQptkro?feature=shared
 
-## J.link menuju dokumen
+## J. link menuju dokumen
 
 Dapat di lihat di dalam dokumen di bawah ini:
 - [Usulan Masalah](docs/usulan-masalah.md)
