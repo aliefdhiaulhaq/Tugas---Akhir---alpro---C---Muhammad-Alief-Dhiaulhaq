@@ -140,7 +140,20 @@ Data yang digunakan meliputi nama barang, nama ruangan, jumlah keseluruhan baran
 * **Repo** : https://github.com/aliefdhiaulhaq/Tugas---Akhir---alpro---C---Muhammad-Alief-Dhiaulhaq.git
 * **Link YouTube** : https://youtu.be/qXFMMQptkro?feature=shared
 
-## J. Sumber Referensi
+## J.link menuju dokumen
+
+Dapat di lihat di dalam dokumen di bawah ini:
+- [Usulan Masalah](docs/usulan-masalah.md)
+- [Rancangan](docs/rancangan.pdf)
+- [Laporan](docs/laporan.md)
+- [Catatan Proses](docs/catatan-proses.md)
+- [Penggunaan-ai](docs/penggunaan-ai.md)
+- [Pengujian](docs/Pengujian.pdf)
+
+
+
+
+## k. Sumber Referensi
 
 Berikut merupakan sumber yang digunakan sebagai bahan pembelajaran dan pendukung pengerjaan proyek:
 
